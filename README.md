@@ -2,7 +2,7 @@
 
 Invoice management system for agricultural contractors in Farming Simulator 25.
 
-[![Version](https://img.shields.io/badge/version-1.2.1.0-blue.svg)](https://www.farming-simulator.com/mod.php?mod_id=353530&title=fs2025)
+[![Version](https://img.shields.io/badge/version-1.2.2.0-blue.svg)](https://www.farming-simulator.com/mod.php?mod_id=353530&title=fs2025)
 [![FS25](https://img.shields.io/badge/FS25-compatible-green.svg)](https://farming-simulator.com/)
 [![Multiplayer](https://img.shields.io/badge/multiplayer-supported-success.svg)](#)
 [![Languages](https://img.shields.io/badge/languages-27-blue.svg)](#)
@@ -57,6 +57,10 @@ Download from the official [Farming Simulator ModHub](https://www.farming-simula
 | Late payment penalties | On | Due after 1 month, then 5% per started overdue month, capped at 25% |
 
 ## Changelog
+
+### v1.2.2.0
+- Updated the mod descriptor to meet current Farming Simulator 25 requirements
+- Improved error reporting for late-payment penalty processing and overdue notifications
 
 ### v1.2.1.0
 - Fixed line prices when reopening an invoice draft

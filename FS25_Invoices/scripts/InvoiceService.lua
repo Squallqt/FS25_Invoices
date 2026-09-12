@@ -209,10 +209,7 @@ function InvoiceService:processPenalties()
                         changed = true
                         table.insert(penaltyUpdates, {id = invoice.id, penaltyAmount = newPenalty})
                         if oldPenalty == 0 and newPenalty > 0 then
-                            local ok, err = pcall(self.notifyOverdue, self, invoice)
-                            if not ok then
-                                Logging.warning("[InvoiceService] notifyOverdue error: %s", tostring(err))
-                            end
+                            self:notifyOverdue(invoice)
                         end
                     end
                 end
@@ -845,10 +842,7 @@ function InvoiceService:update(dt)
         self.penaltyTimer = self.penaltyTimer - dt
         if self.penaltyTimer <= 0 then
             self.penaltyTimer = InvoiceService.PENALTY_CHECK_INTERVAL
-            local ok, err = pcall(self.processPenalties, self)
-            if not ok then
-                Logging.warning("[InvoiceService] processPenalties error: %s", tostring(err))
-            end
+            self:processPenalties()
         end
     end
 

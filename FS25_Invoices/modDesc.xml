@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" standalone="no" ?>
-<modDesc descVersion="111">
+<modDesc descVersion="113">
     <author>Squallqt</author>
-    <version>1.2.1.0</version>
+    <version>1.2.2.0</version>
     <title>
         <en>Invoices</en>
         <de>Rechnungen</de>
@@ -27,6 +27,8 @@ Access via the dedicated tab in the InGame Menu (ESC).
 
 Changelog:
 
+1.2.2.0:
+- Improved error reporting for late-payment penalty processing and overdue notifications
 1.2.1.0:
 - Fixed line prices when reopening an invoice draft
 - Fixed payment due dates and late fees: invoices are due after one in-game month, then accrue 5% per started overdue month from the first overdue day, capped at 25%
@@ -83,6 +85,8 @@ Zugriff über den eigenen Tab im InGame-Menü (ESC).
 
 Changelog:
 
+1.2.2.0:
+- Fehlerprotokollierung bei der Verarbeitung von Verzugsgebühren und Überfälligkeitsbenachrichtigungen verbessert
 1.2.1.0:
 - Positionspreise beim erneuten Öffnen eines Rechnungsentwurfs korrigiert
 - Fälligkeit und Verzugsgebühren korrigiert: Rechnungen sind nach einem Spielmonat fällig; ab dem ersten Verzugstag werden 5% pro angefangenem Monat berechnet, maximal 25%
@@ -139,6 +143,8 @@ Accès via l'onglet dédié dans le menu en jeu (ECHAP).
 
 Changelog :
 
+1.2.2.0 :
+- Amélioration de la journalisation des erreurs lors du traitement des pénalités de retard et des notifications d'échéance dépassée
 1.2.1.0 :
 - Correction des prix des lignes à la réouverture d'un brouillon de facture
 - Correction des échéances et pénalités de retard : les factures sont dues après un mois en jeu, puis une pénalité de 5% s'applique dès le premier jour de retard pour chaque mois entamé, dans la limite de 25%
